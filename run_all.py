@@ -5,7 +5,7 @@ import json, os, sys
 ROOT = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, ROOT)
 from fvcore import certificate
-from proofs import lemmas, run_c_exhaustive, gen_obligations, smoke_cbmc
+from pruebas import lemmas, run_c_exhaustive, gen_obligations, smoke_cbmc
 
 print("[1/4] Lemas aritméticos (rango completo del contrato)")
 L = [p.to_dict() for p in lemmas.all_lemmas()]
