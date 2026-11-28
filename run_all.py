@@ -1,4 +1,4 @@
-"""Punto de entrada único: ejecuta TODAS las pruebas y escribe report/certificate.json (+ RESUMEN.md).
+"""punto de entrada único: ejecuta TODAS las pruebas y escribe report/certificate.json (+ RESUMEN.md).
 Uso:  python run_all.py            (firma HMAC si defines la variable de entorno FV_KEY)
 """
 import json, os, sys
